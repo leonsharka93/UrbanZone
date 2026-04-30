@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UrbanZone - Premium Sneakers & Streetwear at Affordable Prices. Fast Delivery, Original Quality, Cash on Delivery Available.">
+    <meta name="keywords" content="sneakers, streetwear, nike, jordan, adidas, affordable sneakers, cash on delivery">
+    <title>UrbanZone | Premium Sneakers & Streetwear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a class="nav-logo" onclick="navigateTo('home')">
+                <svg viewBox="0 0 36 36" fill="none">
+                    <rect width="36" height="36" rx="8" fill="white"/>
+                    <path d="M8 28V12l6 8 4-12 4 12 6-8v16H8z" fill="black"/>
+                </svg>
+                <span>UrbanZone</span>
+            </a>
+            <ul class="nav-links">
+                <li><a onclick="navigateTo('home')" class="active" data-page="home">Home</a></li>
+                <li><a onclick="navigateTo('shop')" data-page="shop">Shop</a></li>
+                <li><a onclick="navigateTo('about')" data-page="about">About</a></li>
+                <li><a onclick="navigateTo('contact')" data-page="contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon" onclick="toggleCart()" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a onclick="navigateTo('home'); closeMobileMenu()">Home</a>
+        <a onclick="navigateTo('shop'); closeMobileMenu()">Shop</a>
+        <a onclick="navigateTo('about'); closeMobileMenu()">About</a>
+        <a onclick="navigateTo('contact'); closeMobileMenu()">Contact</a>
+    </div>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-banner">
+        <div class="marquee-content">
+            <span class="marquee-item"><i class="fas fa-truck-fast"></i> Free Shipping on Orders Over $100</span>
+            <span class="marquee-item"><i class="fas fa-shield-halved"></i> 100% Original Quality</span>
+            <span class="marquee-item"><i class="fas fa-money-bill-wave"></i> Cash on Delivery Available</span>
+            <span class="marquee-item"><i class="fas fa-clock"></i> Fast Delivery 1-3 Days</span>
+            <span class="marquee-item"><i class="fas fa-rotate-left"></i> Easy Returns & Exchange</span>
+            <span class="marquee-item"><i class="fas fa-truck-fast"></i> Free Shipping on Orders Over $100</span>
+            <span class="marquee-item"><i class="fas fa-shield-halved"></i> 100% Original Quality</span>
+            <span class="marquee-item"><i class="fas fa-money-bill-wave"></i> Cash on Delivery Available</span>
+            <span class="marquee-item"><i class="fas fa-clock"></i> Fast Delivery 1-3 Days</span>
+            <span class="marquee-item"><i class="fas fa-rotate-left"></i> Easy Returns & Exchange</span>
+        </div>
+    </div>
+
+    <!-- HOME PAGE -->
+    <section class="page-section active" id="page-home">
+        <!-- Hero -->
+        <div class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-gradient"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-bolt"></i> New Collection 2025
+                    </div>
+                    <h1 class="hero-title">
+                        Step Into<br>
+                        <span class="outline-text">Your</span> Style
+                    </h1>
+                    <p class="hero-desc">
+                        Premium sneakers at unbeatable prices. From classic Jordans to the latest Dunks — find your perfect pair and stand out from the crowd.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" onclick="navigateTo('shop')">
+                            <i class="fas fa-shopping-bag"></i> Shop Now
+                        </button>
+                        <button class="btn btn-outline" onclick="navigateTo('about')">
+                            <i class="fas fa-play"></i> Our Story
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div>
+                            <div class="hero-stat-num">5K+</div>
+                            <div class="hero-stat-label">Happy Customers</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num">200+</div>
+                            <div class="hero-stat-label">Styles Available</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num">4.9★</div>
+                            <div class="hero-stat-label">Customer Rating</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://image.qwenlm.ai/public_source/a9d9d4c0-3d2b-4b2d-a79a-9707ace82d0c/1e813d649-2cdb-4f42-b302-d23dc5156d06.png" alt="Featured Sneakers" class="hero-shoe-img">
+                    <div class="hero-floating-tag tag-1">
+                        <i class="fas fa-fire" style="color: var(--red)"></i> Trending Now
+                    </div>
+                    <div class="hero-floating-tag tag-2">
+                        <i class="fas fa-tag" style="color: var(--green)"></i> Up to 40% Off
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Products -->
+        <div class="section">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label">🔥 Hot Drops</div>
+                <h2 class="section-title">Best Sellers</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="products-grid" id="featuredGrid">
+                <!-- Populated by JS -->
+            </div>
+            <div style="text-align: center; margin-top: 48px;">
+                <button class="btn btn-outline" onclick="navigateTo('shop')">
+                    View All Products <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="section" style="background: var(--dark); border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); max-width: 100%; padding-left: 0; padding-right: 0;">
+            <div style="max-width: 1400px; margin: 0 auto; padding: 0 24px;">
+                <div class="section-header animate-on-scroll">
+                    <div class="section-label">Why UrbanZone?</div>
+                    <h2 class="section-title">The UrbanZone Promise</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">💰</div>
+                        <h3 class="feature-title">Best Prices</h3>
+                        <p class="feature-desc">Premium sneakers at prices that won't break the bank. We guarantee the best deals in town.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">🚀</div>
+                        <h3 class="feature-title">Fast Delivery</h3>
+                        <p class="feature-desc">Get your kicks in 1-3 business days. We ship nationwide with reliable tracking.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">✅</div>
+                        <h3 class="feature-title">Original Quality</h3>
+                        <p class="feature-desc">Every pair is quality-checked. We source only authentic, top-grade sneakers.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">🔄</div>
+                        <h3 class="feature-title">Easy Returns</h3>
+                        <p class="feature-desc">Not the right fit? No worries. Easy returns and exchanges within 14 days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="section">
+            <div class="features-grid" style="margin-bottom: 40px;">
+                <div class="feature-card animate-on-scroll" style="border-color: rgba(34,197,94,0.2);">
+                    <div class="feature-icon" style="background: rgba(34,197,94,0.1); color: var(--green);">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="feature-title">Cash on Delivery</h3>
+                    <p class="feature-desc">Pay when you receive. No risk, no stress. Shop with confidence.</p>
+                </div>
+                <div class="feature-card animate-on-scroll" style="border-color: rgba(34,197,94,0.2);">
+                    <div class="feature-icon" style="background: rgba(34,197,94,0.1); color: var(--green);">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3 class="feature-title">Fast Shipping 1-3 Days</h3>
+                    <p class="feature-desc">Express delivery right to your doorstep. Track every step of the way.</p>
+                </div>
+                <div class="feature-card animate-on-scroll" style="border-color: rgba(34,197,94,0.2);">
+                    <div class="feature-icon" style="background: rgba(34,197,94,0.1); color: var(--green);">
+                        <i class="fas fa-rotate-left"></i>
+                    </div>
+                    <h3 class="feature-title">Easy Returns</h3>
+                    <p class="feature-desc">Changed your mind? Easy 14-day return policy with no questions asked.</p>
+                </div>
+            </div>
+            <div class="cta-banner animate-on-scroll">
+                <h2 class="cta-banner-title">Ready to Cop Your Next Pair?</h2>
+                <p class="cta-banner-desc">Join 5,000+ happy customers. New drops every week — don't miss out.</p>
+                <button class="btn btn-red" onclick="navigateTo('shop')">
+                    <i class="fas fa-shopping-bag"></i> Shop Collection
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOP PAGE -->
+    <section class="page-section" id="page-shop">
+        <div class="shop-container">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <div class="section-label">Collection</div>
+                <h1 class="section-title">All Products</h1>
+                <div class="section-divider"></div>
+            </div>
+
+            <button class="mobile-filter-btn" onclick="toggleFilters()">
+                <i class="fas fa-sliders"></i> Filters
+            </button>
+
+            <div class="shop-layout">
+                <aside class="shop-filters" id="shopFilters">
+                    <div class="filter-group">
+                        <div class="filter-title">Brand</div>
+                        <div class="filter-options">
+                            <button class="filter-option active" onclick="filterByBrand('all', this)">All Brands</button>
+                            <button class="filter-option" onclick="filterByBrand('Nike', this)">Nike</button>
+                            <button class="filter-option" onclick="filterByBrand('Adidas', this)">Adidas</button>
+                            <button class="filter-option" onclick="filterByBrand('New Balance', this)">New Balance</button>
+                            <button class="filter-option" onclick="filterByBrand('Puma', this)">Puma</button>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <div class="filter-title">Size</div>
+                        <div class="filter-sizes">
+                            <button class="filter-size-btn" onclick="filterBySize('38', this)">38</button>
+                            <button class="filter-size-btn" onclick="filterBySize('39', this)">39</button>
+                            <button class="filter-size-btn" onclick="filterBySize('40', this)">40</button>
+                            <button class="filter-size-btn" onclick="filterBySize('41', this)">41</button>
+                            <button class="filter-size-btn" onclick="filterBySize('42', this)">42</button>
+                            <button class="filter-size-btn" onclick="filterBySize('43', this)">43</button>
+                            <button class="filter-size-btn" onclick="filterBySize('44', this)">44</button>
+                            <button class="filter-size-btn" onclick="filterBySize('45', this)">45</button>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <div class="filter-title">Price Range</div>
+                        <div class="filter-options">
+                            <button class="filter-option active" onclick="filterByPrice('all', this)">All Prices</button>
+                            <button class="filter-option" onclick="filterByPrice('under-100', this)">Under $100</button>
+                            <button class="filter-option" onclick="filterByPrice('100-150', this)">$100 - $150</button>
+                            <button class="filter-option" onclick="filterByPrice('over-150', this)">Over $150</button>
+                        </div>
+                    </div>
+                </aside>
+
+                <div>
+                    <div class="shop-header">
+                        <span class="shop-count" id="shopCount">Showing 8 products</span>
+                        <div class="shop-sort">
+                            <select onchange="sortProducts(this.value)">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="name">Name A-Z</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="products-grid" id="shopGrid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT DETAIL PAGE -->
+    <section class="page-section" id="page-product">
+        <div class="product-detail">
+            <button class="btn btn-outline" onclick="navigateTo('shop')" style="margin-bottom: 32px;">
+                <i class="fas fa-arrow-left"></i> Back to Shop
+            </button>
+            <div class="product-detail-grid">
+                <div class="product-gallery">
+                    <div class="product-main-img">
+                        <img id="productMainImg" src="" alt="Product">
+                    </div>
+                    <div class="product-thumbnails" id="productThumbnails">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-info-brand" id="productBrand">NIKE</div>
+                    <h1 class="product-info-name" id="productName">Air Jordan 1 Low</h1>
+                    <div class="product-info-price-row">
+                        <span class="product-info-price" id="productPrice">$89.99</span>
+                        <span class="product-info-original" id="productOriginal">$129.99</span>
+                        <span class="product-info-discount" id="productDiscount">-31%</span>
+                    </div>
+                    <p class="product-info-desc" id="productDesc">
+                        Premium quality sneakers with iconic design. Features premium leather upper, comfortable cushioned sole, and classic colorway that goes with everything.
+                    </p>
+                    <div class="product-size-label">Select Size</div>
+                    <div class="product-sizes" id="productSizes">
+                        <!-- Populated by JS -->
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn btn-primary" id="addToCartBtn" onclick="addToCartFromDetail()">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-red" id="orderNowBtn" onclick="orderNowWhatsApp()">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                    <div class="product-features">
+                        <div class="product-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Original Quality</span>
+                        </div>
+                        <div class="product-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fast Delivery 1-3 Days</span>
+                        </div>
+                        <div class="product-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cash on Delivery</span>
+                        </div>
+                        <div class="product-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Easy Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section class="page-section" id="page-about">
+        <div class="about-container">
+            <div class="about-hero animate-on-scroll">
+                <div class="section-label">Our Story</div>
+                <h1 class="about-hero-title">About UrbanZone</h1>
+                <p class="about-hero-desc">Born from a passion for sneakers and street culture, UrbanZone is your destination for premium footwear at prices that make sense.</p>
+            </div>
+
+            <div class="about-grid animate-on-scroll">
+                <div class="about-img">
+                    <img src="https://image.qwenlm.ai/public_source/a9d9d4c0-3d2b-4b2d-a79a-9707ace82d0c/1e813d649-2cdb-4f42-b302-d23dc5156d06.png" alt="UrbanZone Sneakers">
+                </div>
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>UrbanZone was founded with one simple idea: everyone deserves to wear premium sneakers without paying premium prices. We source the best quality footwear from trusted suppliers and deliver them straight to your door.</p>
+                    <p>From classic Nike Air Jordans to the latest Adidas drops, we curate the hottest styles so you don't have to search. Every pair goes through quality checks to ensure you get nothing but the best.</p>
+                    <p>Our community of sneakerheads and streetwear enthusiasts is growing every day. Join 5,000+ happy customers who trust UrbanZone for their kicks.</p>
+                </div>
+            </div>
+
+            <div class="about-grid animate-on-scroll" style="direction: rtl;">
+                <div class="about-img" style="direction: ltr;">
+                    <img src="https://image.qwenlm.ai/public_source/a9d9d4c0-3d2b-4b2d-a79a-9707ace82d0c/1f2321210-c956-418b-9afd-acd3aea71077.png" alt="Premium Quality">
+                </div>
+                <div class="about-text" style="direction: ltr;">
+                    <h3>Why Choose Us?</h3>
+                    <p>We're not just another sneaker store. UrbanZone is built on trust, quality, and community. We believe in transparent pricing, honest descriptions, and putting our customers first.</p>
+                    <p>Every order comes with our UrbanZone guarantee — if you're not satisfied, we'll make it right. That's the UrbanZone promise.</p>
+                </div>
+            </div>
+
+            <div class="about-values animate-on-scroll">
+                <div class="about-value">
+                    <div class="about-value-num">5K+</div>
+                    <div class="about-value-label">Happy Customers</div>
+                </div>
+                <div class="about-value">
+                    <div class="about-value-num">200+</div>
+                    <div class="about-value-label">Styles Available</div>
+                </div>
+                <div class="about-value">
+                    <div class="about-value-num">1-3</div>
+                    <div class="about-value-label">Days Delivery</div>
+                </div>
+                <div class="about-value">
+                    <div class="about-value-num">4.9★</div>
+                    <div class="about-value-label">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section class="page-section" id="page-contact">
+        <div class="contact-container">
+            <div class="contact-hero animate-on-scroll">
+                <div class="section-label">Get In Touch</div>
+                <h1>Contact Us</h1>
+                <p>Have a question? We'd love to hear from you. Reach out through any of the channels below.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="https://wa.me/1234567890?text=Hi%20UrbanZone!%20I'm%20interested%20in%20your%20sneakers" target="_blank" class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="contact-card-title">WhatsApp</h3>
+                    <p class="contact-card-desc">Chat with us directly for orders, questions, or custom requests. We usually reply within minutes!</p>
+                    <span class="contact-card-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> Message Us
+                    </span>
+                </a>
+                <a href="https://www.instagram.com/urbanzonee_/" target="_blank" class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3 class="contact-card-title">Instagram</h3>
+                    <p class="contact-card-desc">Follow us for the latest drops, style inspiration, and exclusive deals. DM us anytime!</p>
+                    <span class="contact-card-btn instagram-btn">
+                        <i class="fab fa-instagram"></i> Follow Us
+                    </span>
+                </a>
+                <div class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="contact-card-title">Email</h3>
+                    <p class="contact-card-desc">For business inquiries, partnerships, or detailed questions about our products.</p>
+                    <span class="contact-card-btn" style="background: var(--dark-3); color: var(--white);">
+                        <i class="fas fa-envelope"></i> hello@urbanzone.com
+                    </span>
+                </div>
+                <div class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon" style="background: rgba(255,255,255,0.1); color: var(--white);">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="contact-card-title">Business Hours</h3>
+                    <p class="contact-card-desc">Monday - Saturday: 9AM - 9PM<br>Sunday: 10AM - 6PM<br>WhatsApp available 24/7</p>
+                    <span class="contact-card-btn" style="background: var(--dark-3); color: var(--green);">
+                        <i class="fas fa-circle" style="font-size: 0.5rem;"></i> We're Online
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-name">UrbanZone</div>
+                    <p class="footer-brand-desc">Premium sneakers at affordable prices. Your one-stop destination for the hottest streetwear kicks. Fast delivery, easy returns, cash on delivery available.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/urbanzonee_/" target="_blank" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/1234567890" target="_blank" class="footer-social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a onclick="navigateTo('home')">Home</a></li>
+                        <li><a onclick="navigateTo('shop')">Shop</a></li>
+                        <li><a onclick="navigateTo('about')">About Us</a></li>
+                        <li><a onclick="navigateTo('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a>Shipping Info</a></li>
+                        <li><a>Return Policy</a></li>
+                        <li><a>Size Guide</a></li>
+                        <li><a>FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp" style="margin-right: 8px;"></i>WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/urbanzonee_/" target="_blank"><i class="fab fa-instagram" style="margin-right: 8px;"></i>@urbanzonee_</a></li>
+                        <li><a><i class="fas fa-envelope" style="margin-right: 8px;"></i>hello@urbanzone.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 UrbanZone. All rights reserved.</p>
+                <div class="footer-payment">
+                    <span>We Accept:</span>
+                    <i class="fas fa-money-bill-wave" title="Cash on Delivery"></i>
+                    <i class="fab fa-cc-visa" title="Visa"></i>
+                    <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fab fa-apple-pay" title="Apple Pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag" style="margin-right: 8px;"></i> Your Cart</h3>
+            <button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+                <button class="btn btn-primary" onclick="navigateTo('shop'); toggleCart();" style="font-size: 0.8rem; padding: 12px 24px;">Start Shopping</button>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span class="cart-total-label">Total</span>
+                <span class="cart-total-price" id="cartTotal">$0.00</span>
+            </div>
+            <button class="cart-whatsapp-btn" onclick="checkoutWhatsApp()">
+                <i class="fab fa-whatsapp"></i> Order via WhatsApp
+            </button>
+            <div class="cart-cod-note">
+                <i class="fas fa-money-bill-wave"></i> Cash on Delivery Available
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <div class="toast-icon"><i class="fas fa-check"></i></div>
+        <span class="toast-text" id="toastText">Added to cart!</span>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/1234567890?text=Hi%20UrbanZone!" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
